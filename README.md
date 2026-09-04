@@ -27,4 +27,8 @@ This project trains a **Logistic Regression** model using **TF-IDF vectorization
 2. **Start dev server:** Start the development server to run the app locally with hot module reloading (`npm run dev`)
 3. **Production linting:** For production builds, update the ESLint configuration to enable type-aware linting rules for stricter code quality
 
+## Notes
+* Ensure the dataset file is present before running the training script, otherwise it will show a missing file error.
+* The React Compiler is not enabled by default in this template due to its impact on build performance.
+* Optional plugins like `eslint-plugin-react-x` and `eslint-plugin-react-dom` can be added for React-specific linting.
 
